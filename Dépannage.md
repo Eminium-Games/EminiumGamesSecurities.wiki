@@ -1,5 +1,3 @@
-# Dépannage
- 
 ## Problèmes courants
  
 ### Je ne peux pas me connecter
