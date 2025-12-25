@@ -1,5 +1,3 @@
-# Permissions
-
 Le plugin utilise la permission suivante :
 
 - `security.admin` - Donne accès aux fonctionnalités d'administration (nécessite authentification)
