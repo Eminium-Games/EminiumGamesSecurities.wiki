@@ -1,5 +1,3 @@
-# Configuration
-
 ## Fichier config.yml
 
 ```yaml
