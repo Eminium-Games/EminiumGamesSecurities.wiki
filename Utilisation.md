@@ -1,5 +1,3 @@
-# Utilisation
- 
 ## Pour les administrateurs
 1. Connectez-vous avec `/admin <motdepasse>`
 2. Pour vous déconnecter : `/adminlogout`
